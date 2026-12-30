@@ -6,6 +6,6 @@
 window.FIREBASE_CONFIG = {
  apiKey:    "AIzaSyBOn_1O_Ri48oQBXpb7tfHSwINwkkY3G08",
   projectId: "raza-erp",
-  email:     "raeesdec12@gmail.com",
+  email:     "yaardikhan@gmail.com",
   password:  "admin123"
 };
